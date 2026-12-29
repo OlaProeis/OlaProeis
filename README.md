@@ -25,7 +25,6 @@
 - 💼 Microsoft 365 consultant since 2020: Azure, Microsoft Graph, Purview, PowerShell
 - 🤖 Heavy Cursor user since 2023, building agents and AI-assisted workflows
 - 🦀 Author of [Ferrite](https://getferrite.dev), a native Markdown editor in Rust with 2,000+ stars
-- 🎓 Microsoft certified, including AI-900
 - 📍 Drammen, Norway
 - 🔗 [LinkedIn](https://www.linkedin.com/in/ola-pr%C3%B8is-95656812/)
 
