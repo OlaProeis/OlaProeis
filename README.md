@@ -30,6 +30,20 @@
 
 ---
 
+## 🚧 Coming in January: Ferro & FerroTools
+
+> **FerroTools** is a suite of 15 fast, native Windows utilities for the jobs that still live in old MMC snap-ins. Think Device Manager, Services, Task Scheduler, Registry Editor, Firewall, Event Viewer, Certificates, Disks, Processes and more, rebuilt from scratch in Rust.
+>
+> - ⚡ Opens instantly with no UAC prompt, and asks for admin rights only when an action actually needs them
+> - 🔍 Search everywhere, plain-language triggers and errors instead of raw hex codes, and exports to XML, YAML and JSON
+> - 🤖 Ships with `ferro-mcp`, an MCP server that gives local AI agents the same view of your system
+>
+> **Ferro** is the foundation underneath: a zero-dependency Rust workspace for Win32, with windowing, tray, hotkeys, an immediate-mode UI toolkit, plus strict JSON, TOML and YAML crates.
+>
+> Native Win32 all the way down, no Electron. ⭐ Watch this space.
+
+---
+
 ## ⭐ Featured
 
 | Project | What it is |
